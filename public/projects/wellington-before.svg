@@ -1,0 +1,14 @@
+<svg width="900" height="720" viewBox="0 0 900 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="720" rx="36" fill="#E5E7EB"/>
+  <rect x="62" y="86" width="776" height="550" rx="28" fill="#F8FAFC"/>
+  <rect x="120" y="142" width="280" height="32" rx="16" fill="#64748B"/>
+  <rect x="120" y="194" width="368" height="18" rx="9" fill="#94A3B8"/>
+  <rect x="120" y="266" width="660" height="260" rx="26" fill="#D1D5DB"/>
+  <path d="M140 296H760" stroke="#9CA3AF" stroke-width="8" stroke-dasharray="18 18"/>
+  <path d="M142 362H758" stroke="#9CA3AF" stroke-width="8" stroke-dasharray="18 18"/>
+  <path d="M142 432H758" stroke="#9CA3AF" stroke-width="8" stroke-dasharray="18 18"/>
+  <circle cx="660" cy="216" r="54" fill="#E2E8F0"/>
+  <path d="M626 182L694 250" stroke="#991B1B" stroke-width="18" stroke-linecap="round"/>
+  <path d="M694 182L626 250" stroke="#991B1B" stroke-width="18" stroke-linecap="round"/>
+  <text x="120" y="592" fill="#475569" font-family="Arial, sans-serif" font-size="28" font-weight="700">Legacy adhesive residues and uneven finish</text>
+</svg>

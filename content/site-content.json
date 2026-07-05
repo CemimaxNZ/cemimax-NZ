@@ -1,0 +1,368 @@
+{
+  "company": {
+    "name": "Cemimax New Zealand",
+    "shortName": "Cemimax",
+    "tagline": "Professional flooring preparation systems for New Zealand construction",
+    "description": "Cemimax provides professional self-leveling compounds, repair mortars, and flooring preparation systems for New Zealand contractors, builders, and commercial construction teams.",
+    "email": "info@cemimax.co.nz",
+    "phone": "021 023 13450",
+    "whatsapp": "642102313450",
+    "address": "Suite A 23 Canaveral Drive, Rosedale, Auckland 0632, New Zealand"
+  },
+  "home": {
+    "eyebrow": "Premium flooring solutions",
+    "heroTitle": "High Performance Flooring Solutions for New Zealand Construction",
+    "heroDescription": "Cemimax supplies professional self-leveling compounds, repair mortars, and flooring preparation systems for builders, flooring contractors, and construction companies across New Zealand.",
+    "benefits": [
+      {
+        "title": "Fast curing",
+        "description": "Keep projects moving with rapid hardening systems designed for tight programme windows."
+      },
+      {
+        "title": "High strength",
+        "description": "Choose from high-compressive-strength overlays, repair mortars, and structural preparation systems."
+      },
+      {
+        "title": "Easy application",
+        "description": "Flowable, pumpable, and contractor-friendly products for efficient installs across varied substrates."
+      }
+    ],
+    "whyTitle": "Systems built for site realities, not brochure promises",
+    "whyDescription": "Cemimax combines rapid turnaround, strong substrate performance, and practical application benefits that matter on residential, commercial, and industrial jobs.",
+    "whyItems": [
+      {
+        "title": "Moisture-aware preparation",
+        "copy": "Choose primers and leveling systems designed for difficult substrate conditions, adhesive residues, and moisture-sensitive builds."
+      },
+      {
+        "title": "NZ project-ready product range",
+        "copy": "Cover patching, priming, self-leveling, and structural repair needs with a connected, contractor-focused system lineup."
+      },
+      {
+        "title": "Faster programme delivery",
+        "copy": "Use rapid-drying products that help keep sequencing tight across fit-outs, refurbishments, and new construction."
+      }
+    ],
+    "categoriesTitle": "Preparation systems for every stage of the flooring build",
+    "categoriesDescription": "A focused lineup for leveling, repairing, and bonding across New Zealand construction and refurbishment projects.",
+    "applicationsTitle": "Specified across residential, commercial, industrial, and renovation work",
+    "applicationsDescription": "Cemimax systems are shaped around the needs of flooring contractors, builders, and fit-out teams working under real site pressure.",
+    "projectsTitle": "Visual stories from the kinds of subfloor challenges contractors face every week",
+    "projectsDescription": "Illustrative project snapshots show how Cemimax systems fit into industrial renewals, retail refurbishments, and residential flooring preparation.",
+    "supportItems": [
+      "Commercial fit-out support",
+      "Industrial flooring preparation",
+      "Builder and contractor enquiries"
+    ],
+    "ctaTitle": "Need product advice for your next flooring project?",
+    "ctaDescription": "Share your project type, substrate condition, and timeframe. Cemimax can recommend the right self-leveling, repair, and primer system for the job."
+  },
+  "productsPage": {
+    "eyebrow": "Product range",
+    "title": "New Zealand flooring, tiling, repair, and substrate preparation systems",
+    "description": "Browse the Cemimax New Zealand product directory across adhesives, primers, moisture retarders, leveling compounds, patching systems, tiling products, and specialist repair materials.",
+    "categoriesIntroTitle": "Six practical product groups for builders, flooring contractors, and project teams",
+    "categoriesIntroDescription": "This directory is structured like a technical product catalogue, making it easier to compare systems, open TDS or BPIR files, and find the right material for the site condition.",
+    "ctaTitle": "Need help choosing the right product for your subfloor condition?",
+    "ctaDescription": "Tell Cemimax whether the site is residential, commercial, or industrial, and whether moisture, repair depth, or speed is the main challenge."
+  },
+  "applicationsPage": {
+    "eyebrow": "Applications",
+    "title": "Built for the project types New Zealand contractors handle every day",
+    "description": "From apartment developments to industrial refurbishments, Cemimax systems support subfloor preparation where programme pressure, durability, and finish quality all matter.",
+    "ctaTitle": "Need specification guidance for a specific build type or substrate?",
+    "ctaDescription": "Cemimax can help align products to project demands such as timber floors, heavy traffic areas, difficult existing surfaces, or wet-area preparation."
+  },
+  "projectsPage": {
+    "eyebrow": "Projects",
+    "title": "New Zealand-focused flooring case studies and project snapshots",
+    "description": "These case studies show the kinds of substrate issues Cemimax systems can help solve, from moisture-sensitive renewals to crack-resistant smoothing over timber.",
+    "ctaTitle": "Want to discuss a project with unusual substrate conditions or a tight delivery window?",
+    "ctaDescription": "Share the location, floor finish, and site constraints, and Cemimax can help point you toward a suitable system."
+  },
+  "contactPage": {
+    "eyebrow": "Contact Cemimax",
+    "title": "Discuss your next flooring project",
+    "description": "Reach out for product guidance, specification support, or project advice. Cemimax serves the New Zealand market from its Auckland office.",
+    "sidebarTitle": "Talk to the Auckland office",
+    "sidebarNoteTitle": "What to send",
+    "sidebarNoteDescription": "The most useful enquiries include the floor finish, substrate type, moisture concerns, required turnaround time, and the project location."
+  },
+  "blogPage": {
+    "eyebrow": "Future content hub",
+    "title": "A blog-ready section for technical articles, project advice, and specification content",
+    "description": "This space is prepared for future SEO content such as product comparisons, moisture control guides, subfloor preparation checklists, and New Zealand project case studies.",
+    "cards": [
+      {
+        "title": "SEO-ready article structure",
+        "description": "Prepared to support future organic search growth with guide pages, FAQs, and technical comparisons."
+      },
+      {
+        "title": "Technical content opportunities",
+        "description": "Ideal for subfloor prep guides, product selection articles, and flooring contractor education."
+      },
+      {
+        "title": "Lead-generation support",
+        "description": "Future blog articles can route readers into sample requests, technical enquiries, and project consultations."
+      }
+    ]
+  },
+  "productCategories": [
+    {
+      "title": "Self-leveling compounds",
+      "description": "Fast, smooth, high-performance leveling systems for resilient, timber, polished, and commercial floor builds."
+    },
+    {
+      "title": "Floor repair mortars",
+      "description": "Repair, rebuild, and patch damaged substrates with systems built for speed, strength, and long-term durability."
+    },
+    {
+      "title": "Primers & bonding agents",
+      "description": "Prepare challenging surfaces and improve adhesion with moisture-tolerant, rapid-drying primer systems."
+    }
+  ],
+  "products": [
+    {
+      "name": "DL24",
+      "category": "Self-leveling compounds",
+      "description": "Economic quick-setting self-leveling compound for universal interior surface preparation.",
+      "application": "Best for smoothing standard subfloors before vinyl, carpet, tile, or timber installs.",
+      "highlights": ["Quick setting", "Good flow properties", "Hand-mix or pump application"]
+    },
+    {
+      "name": "DL33",
+      "category": "Self-leveling compounds",
+      "description": "Commercial-grade self-smoothing compound designed for larger retail and commercial floor areas.",
+      "application": "Ideal for experienced contractors working on large commercial builds and refurbishments.",
+      "highlights": ["Rapid hardening", "Walkable from 2 hours", "Suitable for direct stick"]
+    },
+    {
+      "name": "DL59",
+      "category": "Self-leveling compounds",
+      "description": "High-compressive-strength leveling overlay for heavy traffic areas and polished concrete applications.",
+      "application": "Used where performance under wear, traffic, and demanding overlays matters most.",
+      "highlights": ["C40 compressive strength", "Can be polished", "Interior and exterior use"]
+    },
+    {
+      "name": "DL59 Flex",
+      "category": "Self-leveling compounds",
+      "description": "Fiber-reinforced self-leveling smoothing compound with enhanced flexural strength.",
+      "application": "Excellent over timber substrates, acoustic underlays, and areas where crack resistance is important.",
+      "highlights": ["Fiber-reinforced", "Resists cracking", "Suitable for timber flooring"]
+    },
+    {
+      "name": "Bicomax",
+      "category": "Self-leveling compounds",
+      "description": "Bi-component high-performance self-leveling system designed for wet areas and moisture-tolerant preparation.",
+      "application": "Suitable for damp concrete, old adhesive residues, steel decks, and wet-area subfloors.",
+      "highlights": ["Moisture tolerant", "Wet-area ready", "Exterior suitable"]
+    },
+    {
+      "name": "PP4",
+      "category": "Floor repair mortars",
+      "description": "Fast-drying patching compound for filling and repairing local subfloor imperfections.",
+      "application": "Used to patch small voids, feather edges, and prepare problem spots before floor covering installation.",
+      "highlights": ["Very fine aggregate", "Smooth finish", "Floor covering from 15 minutes"]
+    },
+    {
+      "name": "PP8",
+      "category": "Floor repair mortars",
+      "description": "Rapid strength repair mortar for patching, filling holes, and localized repair work.",
+      "application": "Suitable where fast turnaround and smooth high-strength repairs are required on-site.",
+      "highlights": ["Ready to cover in 60 minutes", "Up to 100 mm build", "Impact resistant"]
+    },
+    {
+      "name": "CEMIpatch HB100",
+      "category": "Floor repair mortars",
+      "description": "High-build, high-strength structural repair mortar for vertical and horizontal concrete repair.",
+      "application": "Used on internal and external structural repair zones where durability and adhesion are critical.",
+      "highlights": ["70 MPa after 28 days", "Shrinkage compensated", "Single-application high build"]
+    },
+    {
+      "name": "Cemi Monotop",
+      "category": "Floor repair mortars",
+      "description": "Polymer-modified lightweight concrete repair mortar for restoration and strengthening work.",
+      "application": "Suitable for repair of damaged concrete in buildings, bridges, and infrastructure assets.",
+      "highlights": ["Class R3 performance", "Low shrinkage", "Hand or machine application"]
+    },
+    {
+      "name": "DP70",
+      "category": "Primers & bonding agents",
+      "description": "Low-emission multi-purpose dispersion primer for interior and exterior use.",
+      "application": "Designed to improve adhesion over absorbent and residue-affected substrates before leveling.",
+      "highlights": ["Ready to use", "High coverage", "Rapid drying"]
+    },
+    {
+      "name": "DP80",
+      "category": "Primers & bonding agents",
+      "description": "Fast-drying film-forming primer with carbon fibre technology for non-absorbent substrates.",
+      "application": "Best for refurbishment over sound ceramic, terrazzo, epoxy, and non-water-soluble adhesive residues.",
+      "highlights": ["Very fast drying", "Carbon fibre technology", "Excellent bond"]
+    },
+    {
+      "name": "DP400",
+      "category": "Primers & bonding agents",
+      "description": "2-component solvent-free epoxy primer for moisture control, crack repair, and substrate strengthening.",
+      "application": "Used where residual moisture, cracked slabs, or substrate reinforcement are project concerns.",
+      "highlights": ["Moisture control up to 100% RH", "Bridges cracks", "Surface hardening primer"]
+    }
+  ],
+  "applications": [
+    {
+      "title": "Residential flooring",
+      "description": "Reliable leveling and repair systems for apartments, homes, and multi-unit residential developments.",
+      "icon": "House",
+      "details": ["Timber and resilient flooring prep", "Radiant floor compatible options", "Smooth finish for high-end installs"]
+    },
+    {
+      "title": "Commercial buildings",
+      "description": "Fast-track floor preparation for retail, offices, schools, healthcare, and public-use spaces.",
+      "icon": "Building2",
+      "details": ["Quick curing to reduce downtime", "Large-area pumpable systems", "Low-VOC solutions for interior work"]
+    },
+    {
+      "title": "Industrial floors",
+      "description": "Heavy-duty underlayment and repair solutions where traffic, loading, and durability are non-negotiable.",
+      "icon": "Factory",
+      "details": ["High compressive strength", "Moisture-tolerant prep systems", "Overlay options for hard-wearing surfaces"]
+    },
+    {
+      "title": "Renovation projects",
+      "description": "Subfloor correction and refurbishment systems for legacy surfaces, difficult substrates, and rapid upgrades.",
+      "icon": "Hammer",
+      "details": ["Works over adhesive residues", "Designed for refurbishment conditions", "Patch, prime, and level with one system family"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "BMW Rushcutters Bay",
+      "location": "Australia",
+      "sector": "Project",
+      "problem": "",
+      "solution": "",
+      "result": "",
+      "beforeImage": "/projects/bmw-rushcutters-bay.jpg",
+      "afterImage": "/projects/bmw-rushcutters-bay.jpg"
+    },
+    {
+      "name": "Kiwi Bank, Customs Street",
+      "location": "Auckland, NZ",
+      "sector": "Project",
+      "problem": "",
+      "solution": "",
+      "result": "",
+      "beforeImage": "/projects/kiwi-bank-customs-street-auckland.jpg",
+      "afterImage": "/projects/kiwi-bank-customs-street-auckland.jpg"
+    },
+    {
+      "name": "Adidas, Sylvia Park",
+      "location": "Auckland, NZ",
+      "sector": "Project",
+      "problem": "",
+      "solution": "",
+      "result": "",
+      "beforeImage": "/projects/adidas-sylvia-park-auckland.jpg",
+      "afterImage": "/projects/adidas-sylvia-park-auckland.jpg"
+    },
+    {
+      "name": "Auckland Airport",
+      "location": "Auckland, NZ",
+      "sector": "Project",
+      "problem": "",
+      "solution": "",
+      "result": "",
+      "beforeImage": "/projects/auckland-airport-auckland.jpg",
+      "afterImage": "/projects/auckland-airport-auckland.jpg"
+    },
+    {
+      "name": "The University of Auckland",
+      "location": "Auckland, NZ",
+      "sector": "Project",
+      "problem": "",
+      "solution": "",
+      "result": "",
+      "beforeImage": "/projects/university-of-auckland.jpg",
+      "afterImage": "/projects/university-of-auckland.jpg"
+    },
+    {
+      "name": "Crown Casino, Barangaroo",
+      "location": "Australia",
+      "sector": "Project",
+      "problem": "",
+      "solution": "",
+      "result": "",
+      "beforeImage": "/projects/crown-casino-barangaroo.jpg",
+      "afterImage": "/projects/crown-casino-barangaroo.jpg"
+    },
+    {
+      "name": "Republic Canberra",
+      "location": "Australia",
+      "sector": "Project",
+      "problem": "",
+      "solution": "",
+      "result": "",
+      "beforeImage": "/projects/republic-canberra.jpg",
+      "afterImage": "/projects/republic-canberra.jpg"
+    },
+    {
+      "name": "Amazon Australia",
+      "location": "Australia",
+      "sector": "Project",
+      "problem": "",
+      "solution": "",
+      "result": "",
+      "beforeImage": "/projects/amazon-australia.jpg",
+      "afterImage": "/projects/amazon-australia.jpg"
+    },
+    {
+      "name": "Concert Hall, Sydney Opera House",
+      "location": "Australia",
+      "sector": "Project",
+      "problem": "",
+      "solution": "",
+      "result": "",
+      "beforeImage": "/projects/concert-hall-sydney-opera-house.jpg",
+      "afterImage": "/projects/concert-hall-sydney-opera-house.jpg"
+    },
+    {
+      "name": "Google HQ, Sydney",
+      "location": "Australia",
+      "sector": "Project",
+      "problem": "",
+      "solution": "",
+      "result": "",
+      "beforeImage": "/projects/google-hq-sydney.jpg",
+      "afterImage": "/projects/google-hq-sydney.jpg"
+    },
+    {
+      "name": "Surry Hills High School",
+      "location": "Sydney, Australia",
+      "sector": "Project",
+      "problem": "",
+      "solution": "",
+      "result": "",
+      "beforeImage": "/projects/surry-hills-high-school.jpg",
+      "afterImage": "/projects/surry-hills-high-school.jpg"
+    },
+    {
+      "name": "King & Phillip",
+      "location": "Australia",
+      "sector": "Project",
+      "problem": "",
+      "solution": "",
+      "result": "",
+      "beforeImage": "/projects/king-phillip-australia.jpg",
+      "afterImage": "/projects/king-phillip-australia.jpg"
+    },
+    {
+      "name": "Taronga Zoo",
+      "location": "Australia",
+      "sector": "Project",
+      "problem": "",
+      "solution": "",
+      "result": "",
+      "beforeImage": "/projects/taronga-zoo-australia.jpg",
+      "afterImage": "/projects/taronga-zoo-australia.jpg"
+    }
+  ]
+}
