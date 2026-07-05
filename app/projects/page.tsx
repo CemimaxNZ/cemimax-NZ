@@ -121,24 +121,24 @@ export default function ProjectsPage() {
       </section>
 
       <section className="container-shell pt-4">
-        <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+        <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {projectShowcase.map((project, index) => (
             <FadeIn key={project.title} delayMs={index * 45}>
-              <article className="overflow-hidden rounded-[1.65rem] border border-slate-200 bg-white shadow-[0_18px_40px_rgba(15,23,42,0.08)]">
-                <div className="relative aspect-[4/3] overflow-hidden bg-slate-100">
+              <article className="overflow-hidden rounded-[1.35rem] border border-slate-200 bg-white shadow-[0_14px_28px_rgba(15,23,42,0.06)]">
+                <div className="relative aspect-[1.25/1] overflow-hidden bg-slate-100">
                   <Image
                     src={project.image}
                     alt={`${project.title} project image`}
                     fill
                     sizes="(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw"
-                    className="object-cover object-center transition duration-500 hover:scale-[1.03]"
+                    className="object-cover object-center transition duration-500 hover:scale-[1.02]"
                   />
                 </div>
-                <div className="p-4 sm:p-5">
-                  <h2 className="text-lg font-semibold tracking-tight text-slate-950 sm:text-xl">
+                <div className="p-3.5 sm:p-4">
+                  <h2 className="text-base font-semibold tracking-tight text-slate-950 sm:text-lg">
                     {project.title}
                   </h2>
-                  <p className="mt-1 text-sm leading-6 text-slate-500">{project.location}</p>
+                  <p className="mt-1 text-xs leading-5 text-slate-500 sm:text-sm">{project.location}</p>
                 </div>
               </article>
             </FadeIn>
