@@ -554,6 +554,16 @@ function normaliseImage(url?: string | null, alt?: string | null): ImageValue | 
   };
 }
 
+const removedProductTitles = new Set(["cemipatch hb100", "cemi monotop"]);
+
+function isRemovedProductContent(value?: string | null) {
+  const normalized = value?.trim().toLowerCase() || "";
+
+  return [...removedProductTitles].some(
+    (title) => normalized === title || normalized.startsWith(`${title} `)
+  );
+}
+
 function createFallbackData(): SiteData {
   return {
     settings: {
@@ -768,11 +778,19 @@ export async function getSiteData(): Promise<SiteData> {
       downloadsPage: result.downloadsPage ?? fallbackData.downloadsPage,
       contactPage: result.contactPage ?? fallbackData.contactPage,
       productCategories: result.productCategories?.length ? result.productCategories : fallbackData.productCategories,
-      products: result.products?.length ? result.products : fallbackData.products,
+      products: result.products?.length
+        ? result.products.filter((product) => !isRemovedProductContent(product.title))
+        : fallbackData.products,
       applications: result.applications?.length ? result.applications : fallbackData.applications,
       projects: result.projects?.length ? result.projects : fallbackData.projects,
       blogPosts: result.blogPosts?.length ? result.blogPosts : fallbackData.blogPosts,
-      downloads: result.downloads?.length ? result.downloads : fallbackData.downloads
+      downloads: result.downloads?.length
+        ? result.downloads.filter(
+            (download) =>
+              !isRemovedProductContent(download.relatedProductTitle) &&
+              !isRemovedProductContent(download.title)
+          )
+        : fallbackData.downloads
     };
   } catch (error) {
     return fallbackData;

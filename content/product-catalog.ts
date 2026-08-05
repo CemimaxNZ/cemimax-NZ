@@ -484,24 +484,6 @@ export const productCatalogProducts: ProductCatalogItem[] = [
     downloads: withBrochure()
   },
   {
-    name: "Cemi Monotop",
-    category: "Others",
-    description:
-      "Polymer modified lightweight fibre-reinforced concrete repair mortar for restoration, strengthening, and structural repair work.",
-    application:
-      "Used on spalling or damaged concrete in buildings, bridges, infrastructure, and superstructure repairs where Class R3 performance is required.",
-    specifications:
-      "Layer thickness: 3-100mm\nInitial set: 2 hours\nFinal set: 6 hours\nDensity: 1.3kg/L\nShelf life: 12 months",
-    highlights: [
-      "Class R3 performance",
-      "Hand or machine application",
-      "Low shrinkage",
-      "Contains corrosion inhibitor"
-    ],
-    image: "/products/cemi-monotop.png",
-    downloads: withBrochure()
-  },
-  {
     name: "Ecotaz",
     category: "Decorative Finishes",
     description:
@@ -569,24 +551,6 @@ export const productCatalogProducts: ProductCatalogItem[] = [
     image: "/products/gp-grout.png",
     downloads: withBrochure()
   },
-  {
-    name: "CEMIpatch HB100",
-    category: "Others",
-    description:
-      "High-build, high-strength, polymer modified structural repair mortar with shrinkage-compensated performance.",
-    application:
-      "Engineered for vertical and horizontal concrete or masonry repair where abrasion resistance, strong adhesion, and high-build repair depth are required.",
-    specifications:
-      "Pack size: 20kg\nCoverage: 2.2 kg per m2 per mm\nWater add: 3.6 litres per 20kg\nAfter 28 days compressive strength: approx. 70MPa",
-    highlights: [
-      "Up to 100mm in one layer",
-      "Low permeability",
-      "High abrasion resistance",
-      "Suitable for internal and external use"
-    ],
-    image: "/products/cemipatch-hb100.png",
-    downloads: withBrochure()
-  }
 ];
 
 type ProductDocumentSeed = {
@@ -610,7 +574,6 @@ const technicalDataSheets: ProductDocumentSeed[] = [
   { product: "PP8", fileUrl: "/downloads/tds/pp8-tds.pdf" },
   { product: "Cemi Screed", fileUrl: "/downloads/tds/cemi-screed-tds.pdf" },
   { product: "Bicomax", fileUrl: "/downloads/tds/bicomax-tds.pdf" },
-  { product: "Cemi Monotop", fileUrl: "/downloads/tds/cemi-monotop-tds.pdf" },
   { product: "DT88", fileUrl: "/downloads/tds/dt88-tds.pdf" },
   { product: "DT85", fileUrl: "/downloads/tds/dt85-tds.pdf" },
   { product: "A300", fileUrl: "/downloads/tds/a300-tds.pdf" },
@@ -636,7 +599,6 @@ const safetyDataSheets: ProductDocumentSeed[] = [
   { product: "PP8", fileUrl: "/downloads/sds/pp8-sds.pdf" },
   { product: "Cemi Screed", fileUrl: "/downloads/sds/cemi-screed-sds.pdf" },
   { product: "Bicomax", fileUrl: "/downloads/sds/bicomax-sds.pdf" },
-  { product: "Cemi Monotop", fileUrl: "/downloads/sds/cemi-monotop-sds.pdf" },
   { product: "DT85", fileUrl: "/downloads/sds/dt85-sds.pdf" },
   { product: "A300", fileUrl: "/downloads/sds/a300-sds.pdf" },
   { product: "A2000", fileUrl: "/downloads/sds/a2000-sds.pdf" },
